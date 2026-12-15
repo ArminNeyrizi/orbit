@@ -2,6 +2,8 @@
 
 Persian RTL marketplace and management workspace for AI and digital subscriptions.
 
+[Live demo on Vercel ↗](https://orbit-subscriptions-bay.vercel.app/) · [Documentation](https://orbit-subscriptions-bay.vercel.app/docs)
+
 ## Stack
 - Next.js App Router, React, TypeScript/JavaScript
 - Fumadocs MDX for product and engineering documentation
