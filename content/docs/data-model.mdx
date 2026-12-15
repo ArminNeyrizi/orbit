@@ -1,0 +1,29 @@
+---
+title: مدل داده
+description: طرح پیشنهادی دیتابیس عملیاتی
+---
+
+## جداول هدف
+
+| جدول | فیلدهای کلیدی |
+| --- | --- |
+| users | id, created_at |
+| organizations | id, name, owner_id |
+| memberships | organization_id, user_id, role |
+| providers | id, name, sale_authorization_status |
+| plans | id, provider_id, name, duration_days, active |
+| prices | id, plan_id, currency, amount, effective_at |
+| orders | id, user_id, status, idempotency_key |
+| order_items | order_id, plan_id, price_snapshot, quantity |
+| payments | id, order_id, gateway_reference, status |
+| subscriptions | id, user_id, plan_id, starts_at, expires_at, status |
+| credit_ledger | id, account_id, delta, reference_id |
+| usage_events | id, model_id, tokens, cost, request_id |
+
+## قواعد یکپارچگی
+
+قیمت سفارش باید Snapshot شود. مبلغ بر اساس واحد پول صریح و عدد صحیح ثبت شود. دفترکل اعتبار append-only باشد؛ اصلاحات با رکورد جبرانی انجام شود. کلید یکتای idempotency و مرجع پرداخت تکرار تراکنش را محدود کند.
+
+## وضعیت فعلی
+
+هیچ دیتابیس واقعی ایجاد نشده است. کاتالوگ و سفارش‌های نمایشی در مرورگر کاربر نگه‌داری می‌شوند.

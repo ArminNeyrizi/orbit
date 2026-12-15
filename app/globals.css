@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+body{font-family:Tahoma,Arial,sans-serif}
+.orbit{--paper:#f6f7fb;--ink:#17243a;--muted:#6a768b;--stroke:#e3e7ef;--accent:#6048d7;--nav:#151c31;background:var(--paper);color:var(--ink);min-height:100vh;display:grid;grid-template-columns:230px minmax(0,1fr);font-size:14px;line-height:1.75}
+.orbit *{box-sizing:border-box}.orbit button,.orbit select,.orbit textarea,.orbit input{font:inherit}.orbit button{cursor:pointer}.orbit button:disabled{opacity:.55;cursor:default}.orbit button:focus-visible,.orbit a:focus-visible,.orbit input:focus-visible,.orbit select:focus-visible,.orbit textarea:focus-visible{outline:2px solid #8e78ff;outline-offset:3px}
+.sidebar{position:sticky;top:0;height:100vh;padding:28px 17px;background:var(--nav);color:#bac2d5;display:flex;flex-direction:column;gap:26px}
+.brand{direction:ltr;display:flex;justify-content:center;align-items:center;gap:10px;color:white;text-decoration:none}.brand strong{font-size:29px;letter-spacing:3px;line-height:1}.brand strong span,.orb-core span{color:#ac93ff}.logo-mark{font-size:30px;color:#c2b4ff;line-height:1}.side-label{color:#8794ad;font-size:11px;padding:0 12px}.sidebar nav{display:grid;gap:6px}.nav-link{display:flex;gap:12px;align-items:center;width:100%;border:0;background:transparent;color:inherit;padding:12px 13px;text-align:right;border-radius:10px}.nav-link:hover{background:#242d44}.nav-link.active{background:#302c52;c¶»§q«^
