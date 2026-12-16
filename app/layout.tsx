@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { RootProvider } from 'fumadocs-ui/provider/next';
+import '@fontsource-variable/vazirmatn';
 import './globals.css';
 export const metadata = { title: 'Orbit | مرکز اشتراک‌های دیجیتال', description: 'فروشگاه، مشاور و مدیریت اشتراک‌های دیجیتال؛ نسخه نمایشی.' };
 export default function Layout({children}:{children:ReactNode}) {
