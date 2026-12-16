@@ -11,7 +11,7 @@ Persian RTL marketplace and management workspace for AI and digital subscription
 - Node.js test runner
 
 ## Local development
-Requires Node.js 22+.
+Requires Node.js 24.
 
 ```bash
 npm install
@@ -25,12 +25,16 @@ Open:
 - `/api/catalog` — demo catalog API
 
 ## Current scope
-- Product catalog, search, filters and sorting
+- Product catalog, search and filters
 - Product comparison
 - Budget-based subscription recommendations
 - Demo cart and local subscription dashboard
 - AI workspace UI and team budget estimator
 - Fumadocs product, architecture, data model, API, roadmap, security and deployment docs
+
+## Orbit typography
+
+The storefront uses Vazirmatn Variable (SIL Open Font License 1.1; the license is included with the Fontsource package). Peyda is the preferred design face, but the redesign does not include or serve proprietary font files. Once the intended domains and web distribution license are confirmed, provide privately managed, licensed WOFF2 assets and define the CSS font family `Orbit Peyda` before the existing fallback in `app/globals.css`. Browser-served webfonts can be copied; do not use this path if the license forbids web distribution.
 
 ## Important limitations
 This is an MVP/demo, not a live subscription store. Prices and initial subscriptions are illustrative. Checkout does not charge money or provision any third-party subscription. AI requests are not sent to real providers. User demo state is stored in browser local storage.
